@@ -50,7 +50,7 @@ async def vehicle(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     vehicle_no = context.args[0].upper()
 
-    vehicle_url = f"https://parivahan-x.paskhinpf9.workers.dev/?vehicle={vehicle_no}"
+    vehicle_url = f"https://vahan-x-rto.hcjffjggjf.workers.dev/?vehicle={number}"
 
     try:
         r = requests.get(vehicle_url, timeout=10)
